@@ -4,8 +4,8 @@ import re
 import requests
 
 # --- 設定區 ---
-HACKMD_TOKEN = "13LYF32ER95MYDKSY7K9CFABPOL10UUTGM5IKTLW8R7CISHM7C"
-NOTE_ID = "ryMVfHe1zg" 
+HACKMD_TOKEN = " " 
+NOTE_ID = " " # 放入筆記的ID，網址最後面一小個字串
 HEADERS = {
     "Authorization": f"Bearer {HACKMD_TOKEN}",
     "Content-Type": "application/json"
